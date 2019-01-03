@@ -26,4 +26,4 @@ Release: `0.1.0`
 [![Build Status](https://travis-ci.com/gridgo/gridgo-connector.svg?branch=patch-0.2.x)](https://travis-ci.com/gridgo/gridgo-connector)
 [![Coverage Status](https://coveralls.io/repos/github/gridgo/gridgo-connector/badge.svg?branch=patch-0.2.x)](https://coveralls.io/github/gridgo/gridgo-connector?branch=patch-0.2.x)
 
-Release: `0.2.0`
+Release: `0.2.1`
